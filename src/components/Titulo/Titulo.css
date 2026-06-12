@@ -1,0 +1,16 @@
+.enzo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+}
+
+.exercicio01 {
+  
+  text-align: center;
+ border: 4px solid #e01313;
+  border-radius: 30px;
+  margin: 20px; /*espaçamento*/
+  width: 400px;
+
+}

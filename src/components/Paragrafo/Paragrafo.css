@@ -1,0 +1,10 @@
+
+.exercicio02 {
+  text-align: center;
+ border: 4px solid #05ff1a;
+  border-radius: 50px;
+  margin: 20px; /*espaçamento*/
+  width: 400px; /*largura*/
+
+
+}

@@ -1,0 +1,25 @@
+
+
+.produto{
+    justify-content: center;
+    align-items: center;
+    margin: 29px;
+    border: 2px solid #00ff4c;
+    border-radius: 20px;
+    width: 300px;
+
+}
+
+.produto h2 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+}
+
+.produto p {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}

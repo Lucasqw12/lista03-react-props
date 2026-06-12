@@ -1,0 +1,8 @@
+.estilo {
+    margin: 30px;
+    display: flex;
+    justify-content: center;
+    color: rgb(250, 3, 44);
+    border: 5px solid #ec5a5a;
+    
+}

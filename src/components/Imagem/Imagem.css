@@ -1,0 +1,9 @@
+
+.img img {
+margin: 20px;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    width: 200px;
+}
+
